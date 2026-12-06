@@ -2,14 +2,6 @@
 
 ## État du prototype
 
-Le projet contient un noyau C++ indépendant, un rasteriseur logiciel 3D et une rue procédurale rudimentaire, les données des quinze quartiers, un profil économique et un cycle jour-nuit. Le système de sauvegarde local versionné conserve le profil, la position, le quartier et l'heure ; les commandes `save` et `load` sont maintenant accessibles dans l'application console.
+Le noyau C++ reste indépendant. Une application console peut se déplacer dans une rue procédurale, afficher un cycle jour-nuit, charger les quartiers, sauvegarder une partie et charger les données validées. Le premier module véhicule introduit l'état stationné, entré, en mouvement ou détruit, avec accélération, freinage simplifié, direction et dommages.
 
-Ce dépôt ne contient pas encore le jeu complet ni des modèles 3D photoréalistes. Les fonctionnalités et ressources absentes ne sont pas déclarées terminées.
-
-## Compilation et vérification
-
-```sh
-cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
-cmake --build build --config Release
-ctest --test-dir build --output-on-failure
-```
+Les véhicules ne sont pas encore intégrés dans la boucle graphique, ni représentés par des modèles 3D externes photoréalistes.

@@ -1,0 +1,3 @@
+add_executable(valenne_vehicle_tests VehicleTests.cpp)
+target_link_libraries(valenne_vehicle_tests PRIVATE valenne_core)
+add_test(NAME vehicles COMMAND valenne_vehicle_tests)
