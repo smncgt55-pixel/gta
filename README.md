@@ -1,17 +1,15 @@
 # VALENNE
 
-## Etat actuel
+## État du prototype
 
-Le dépôt contient les fondations d'un moteur indépendant, un rasteriseur 3D logiciel et une première scène urbaine procédurale. Les données décrivent quinze quartiers et incluent un profil joueur, une économie et des missions initiales. Une horloge de simulation gère le cycle jour-nuit (une journée de jeu par heure réelle), et le monde sait associer une position à un quartier.
+Le projet contient un noyau C++ indépendant, un rasteriseur logiciel 3D et une rue procédurale rudimentaire, les données des quinze quartiers, un profil économique et un cycle jour-nuit. Le système de sauvegarde local versionné conserve maintenant le profil, la position, le quartier et l'heure ; les données chargées sont validées avant d'être acceptées.
 
-Ce prototype reste très loin du jeu final : pas encore de fenêtre graphique, de rendu accéléré, de modèles réalistes, de carte complète, de physique évoluée, de véhicules ou de multijoueur. Les modules absents ne sont pas déclarés terminés.
+Ce dépôt ne contient pas encore le jeu complet ni des modèles 3D photoréalistes. Les fonctionnalités et ressources absentes ne sont pas déclarées terminées.
 
-## Compilation et tests
+## Compilation et vérification
 
 ```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --config Release
 ctest --test-dir build --output-on-failure
 ```
-
-Aucun moteur de jeu tiers n'est utilisé. Aucun modèle 3D externe n'est intégré ; chaque ressource future devra avoir une provenance et une licence vérifiées.
