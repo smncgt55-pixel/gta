@@ -1,14 +1,12 @@
-add_library(valenne_engine INTERFACE)
-target_include_directories(valenne_engine INTERFACE
-    ${CMAKE_CURRENT_SOURCE_DIR}
-)
-
 add_library(valenne_core STATIC
     Core/Engine.cpp
+    Rendering/SoftwareRenderer.cpp
+    World/CityBlock.cpp
 )
 
-target_include_directories(valenne_core PUBLIC
-    ${CMAKE_CURRENT_SOURCE_DIR}
-)
-
-target_link_libraries(valenne_core PUBLIC valenne_engine)
+target_include_directories(valenne_core PUBLIC ${PROJECT_SOURCE_DIR})
+if(MSVC)
+    target_compile_options(valenne_core PRIVATE /W4 /permissive-)
+else()
+    target_compile_options(valenne_core PRIVATE -Wall -Wextra -Wpedantic)
+endif()

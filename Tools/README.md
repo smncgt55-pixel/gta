@@ -1,3 +1,3 @@
-# Outils de VALENNE
+# Outils de développement
 
-Les futurs outils comprendront : éditeur de monde, éditeur de routes, éditeur de matériaux, éditeur de lumière et validateur de ressources.
+Emplacements prévus pour les outils d'édition du monde, des routes, des matériaux et de l'éclairage, ainsi que la validation des ressources. Ils ne sont pas encore implémentés.

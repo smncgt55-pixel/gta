@@ -9,12 +9,13 @@ struct Clock {
 
 class Engine {
 public:
-    Engine();
-    ~Engine();
+    Engine() = default;
+    ~Engine() = default;
 
     bool initialize();
     void run();
     void shutdown();
+    [[nodiscard]] bool isRunning() const noexcept { return running_; }
 
 private:
     bool running_ = false;
