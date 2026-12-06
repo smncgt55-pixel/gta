@@ -2,6 +2,14 @@
 
 ## État du prototype
 
-Le noyau C++ reste indépendant. Une application console peut se déplacer dans une rue procédurale, afficher un cycle jour-nuit, charger les quartiers, sauvegarder une partie et charger les données validées. Le premier module véhicule introduit l'état stationné, entré, en mouvement ou détruit, avec accélération, freinage simplifié, direction et dommages.
+Le noyau C++ reste indépendant. Le prototype dispose d'une rue procédurale, de données de quartiers, d'un cycle jour-nuit, de sauvegardes locales validées, d'un premier module de véhicules et d'un inventaire de base avec piles, ajout, retrait et consommation d'objets.
 
-Les véhicules ne sont pas encore intégrés dans la boucle graphique, ni représentés par des modèles 3D externes photoréalistes.
+Les systèmes de véhicules et d'inventaire sont des modules de logique et ne sont pas encore reliés à une interface graphique. Le projet ne contient pas encore le jeu complet ni des modèles 3D photoréalistes.
+
+## Compilation et vérification
+
+```sh
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --config Release
+ctest --test-dir build --output-on-failure
+```

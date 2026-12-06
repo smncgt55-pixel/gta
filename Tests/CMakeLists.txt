@@ -13,3 +13,11 @@ add_test(NAME world_simulation COMMAND valenne_simulation_tests)
 add_executable(valenne_save_tests SaveSystemTests.cpp ../Game/Save/SaveSystem.cpp)
 target_link_libraries(valenne_save_tests PRIVATE valenne_core)
 add_test(NAME save_system COMMAND valenne_save_tests)
+
+add_executable(valenne_vehicle_tests VehicleTests.cpp)
+target_link_libraries(valenne_vehicle_tests PRIVATE valenne_core)
+add_test(NAME vehicles COMMAND valenne_vehicle_tests)
+
+add_executable(valenne_inventory_tests InventoryTests.cpp)
+target_link_libraries(valenne_inventory_tests PRIVATE valenne_core)
+add_test(NAME inventory COMMAND valenne_inventory_tests)
