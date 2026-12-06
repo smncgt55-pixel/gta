@@ -15,7 +15,7 @@ int main() {
     assert(Valenne::Districts[0].name == "Downtown");
     assert(Valenne::initialMissions[0].state == Valenne::MissionState::Active);
 
-    Valenne::District downtown = Valenne::Districts[0];
+    const Valenne::District downtown = Valenne::Districts[0];
     assert(Valenne::isInsideDistrict(downtown,0.0f,20.0f));
     return 0;
 }
